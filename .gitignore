@@ -1,0 +1,24 @@
+# Environment & Secrets
+.env
+*.env
+auth.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+ora_env/
+venv/
+env/
+
+# LangGraph & Databases
+.langchain/
+.langgraph/
+chroma_db/
+*.db
+*.sqlite
+
+# IDEs
+.vscode/
+.idea/

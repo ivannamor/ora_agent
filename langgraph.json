@@ -1,0 +1,11 @@
+{
+  "dependencies": ["./requirements.txt"],
+  "graphs": {
+    "ora_engine": "./src/ora_graph.py:graph"
+  },
+  "env": ".env",
+  "configurable": {
+    "model_provider": ["openai", "google", "anthropic"],
+    "retrieval_mode": ["precise", "broad"]
+  }
+}
